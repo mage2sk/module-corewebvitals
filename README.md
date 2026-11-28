@@ -6,6 +6,8 @@ The module is aimed at merchants and developers who want field measurements of t
 
 Product page: [kishansavaliya.com/magento-2-corewebvitals.html](https://kishansavaliya.com/magento-2-corewebvitals.html)
 
+Built by [Kishan Savaliya](https://kishansavaliya.com/about). Need it installed or customised, or need other Magento 2 work? [Hire me](https://kishansavaliya.com/hire-me).
+
 ## Features
 
 - Collects LCP using the `largest-contentful-paint` PerformanceObserver entry type (the last reported entry is used).
@@ -172,7 +174,7 @@ No database tables are created by the module, so nothing needs to be dropped. Sa
 ## Support
 
 - Product page: [kishansavaliya.com/magento-2-corewebvitals.html](https://kishansavaliya.com/magento-2-corewebvitals.html)
-- Contact form: [kishansavaliya.com/contact](https://kishansavaliya.com/contact)
+- Contact: [kishansavaliya.com/contact](https://kishansavaliya.com/contact)
 - Email: kishansavaliyakb@gmail.com
 - Bug reports: [GitHub issues](https://github.com/mage2sk/module-corewebvitals/issues)
 
