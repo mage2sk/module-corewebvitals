@@ -174,7 +174,7 @@ No database tables are created by the module, so nothing needs to be dropped. Sa
 ## Support
 
 - Product page: [kishansavaliya.com/magento-2-corewebvitals.html](https://kishansavaliya.com/magento-2-corewebvitals.html)
-- Contact: [kishansavaliya.com/contact](https://kishansavaliya.com/contact)
+- Discord: [discord.gg/jkpZJfQGYP](https://discord.gg/jkpZJfQGYP)
 - Email: kishansavaliyakb@gmail.com
 - Bug reports: [GitHub issues](https://github.com/mage2sk/module-corewebvitals/issues)
 
