@@ -178,6 +178,10 @@ No database tables are created by the module, so nothing needs to be dropped. Sa
 - Email: kishansavaliyakb@gmail.com
 - Bug reports: [GitHub issues](https://github.com/mage2sk/module-corewebvitals/issues)
 
+## Community
+
+Join [CTRL + ALT + AI](https://discord.gg/jkpZJfQGYP), a free Discord community to share prompts, compare AI tools, and learn from real experiments with agents and automation.
+
 ## Documentation
 
 [USER_GUIDE.md](USER_GUIDE.md) is written for store administrators and covers installation, verifying that the module is active, every configuration field, what each metric means, resource hints, the performance HTTP headers, integrating with GA4 or a custom endpoint, and troubleshooting.
